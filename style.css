@@ -1,0 +1,25 @@
+:root { --primary: #2563eb; --dark: #1e293b; }
+
+body { font-family: 'Segoe UI', sans-serif; overflow-x: hidden; }
+
+.product-card {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 12px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.lazy-img {
+    background: #eee;
+    min-height: 200px;
+    object-fit: cover;
+}
+
+/* Mobile First Responsiveness */
+@media (max-width: 768px) {
+    .display-4 { font-size: 2rem; }
+}
